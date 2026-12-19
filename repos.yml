@@ -49,8 +49,33 @@
 - name: Funput
   url: https://github.com/Funput/Funput
   framework: Fcitx5 / IBus
+  license: MIT
   maintainer: Funput
   os: Linux
+- name: Funput
+  url: https://github.com/Funput/Funput
+  framework: macOS Native
+  license: MIT
+  maintainer: Funput
+  os: macOS
+- name: Funput
+  url: https://github.com/Funput/Funput
+  framework: Windows Native
+  license: MIT
+  maintainer: Funput
+  os: Windows
+- name: Funput
+  url: https://github.com/Funput/Funput
+  framework: Android Native
+  license: MIT
+  maintainer: Funput
+  os: Android
+- name: Funput
+  url: https://github.com/Funput/Funput
+  framework: iOS Native
+  license: MIT
+  maintainer: Funput
+  os: iOS
 - name: Gõ Nhanh
   url: https://github.com/khaphanspace/gonhanh.org
   framework: Fcitx5
