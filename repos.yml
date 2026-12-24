@@ -158,6 +158,16 @@
   license: GPL-3.0
   maintainer: Linh Bùi
   os: Linux
+- name: Trống Đồng
+  url: https://github.com/EastmountLab/Fcitx5-TrongDong
+  framework: Fcitx5
+  maintainer: K4zoku
+  os: Linux
+- name: Trống Đồng
+  url: https://github.com/EastmountLab/Fcitx5-TrongDong
+  framework: Fcitx5 Android
+  maintainer: K4zoku
+  os: Android
 - name: TypeVN
   url: https://github.com/vithanhlam/TypeVN
   framework: IBus
